@@ -2,15 +2,16 @@
 
 namespace Horat1us\Environment\Tests\Unit\Exception;
 
+use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Environment\Exception\Invalid;
 
 /**
  * Class InvalidTest
  * @package Horat1us\Environment\Tests\Unit\Exception
- * @coversDefaultClass \Horat1us\Environment\Exception\Invalid
  * @internal
  */
+#[CoversClass(\Horat1us\Environment\Exception\Invalid::class)]
 class InvalidTest extends TestCase
 {
     protected const VALUE = 'value';
