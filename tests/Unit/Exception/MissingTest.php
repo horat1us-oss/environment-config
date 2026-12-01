@@ -2,15 +2,16 @@
 
 namespace Horat1us\Environment\Tests\Unit\Exception;
 
+use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Environment\Exception\Missing;
 
 /**
  * Class MissingTest
  * @package Horat1us\Environment\Tests\Unit\Exception
- * @coversDefaultClass \Horat1us\Environment\Exception\Missing
  * @internal
  */
+#[CoversClass(\Horat1us\Environment\Exception\Missing::class)]
 class MissingTest extends TestCase
 {
     protected const KEY = 'test_key';

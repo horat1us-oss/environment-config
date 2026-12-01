@@ -2,15 +2,16 @@
 
 namespace Horat1us\Environment\Tests\Unit;
 
+use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Environment;
 
 /**
  * Class ConfigTest
  * @package Horat1us\Environment\Tests\Unit
- * @coversDefaultClass \Horat1us\Environment\Config
  * @internal
  */
+#[CoversClass(\Horat1us\Environment\Config::class)]
 class ConfigTest extends TestCase
 {
     public function testPrefix(): void

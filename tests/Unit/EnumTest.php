@@ -2,6 +2,7 @@
 
 namespace Horat1us\Environment\Tests\Unit;
 
+use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Environment\Enum;
 use Horat1us\Environment\Exception;
@@ -9,9 +10,9 @@ use Horat1us\Environment\Exception;
 /**
  * Class EnumTest
  * @package Horat1us\Environment\Tests\Unit
- * @coversDefaultClass \Horat1us\Environment\Enum
  * @internal
  */
+#[CoversClass(\Horat1us\Environment\Enum::class)]
 class EnumTest extends TestCase
 {
     public const VALUE_STRING = 'string';
