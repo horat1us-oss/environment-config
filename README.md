@@ -1,8 +1,9 @@
 # Environment Config
-[![Latest Stable Version](https://poser.pugx.org/horat1us/environment-config/v/stable.png)](https://packagist.org/packages/horat1us/environment-config)
-[![Total Downloads](https://poser.pugx.org/horat1us/environment-config/downloads.png)](https://packagist.org/packages/horat1us/environment-config)
-[![codecov](https://codecov.io/gh/horat1us/environment-config/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/environment-config)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/environment-config/version)](https://packagist.org/packages/horat1us/environment-config)
+[![Total Downloads](https://poser.pugx.org/horat1us/environment-config/downloads)](https://packagist.org/packages/horat1us/environment-config)
 [![Test & Lint](https://github.com/horat1us-oss/environment-config/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/environment-config/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/environment-config/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/environment-config)
+[![License](https://poser.pugx.org/horat1us/environment-config/license)](https://packagist.org/packages/horat1us/environment-config)
 
 Simple class to provide config using `getenv` function with prefix.
 
