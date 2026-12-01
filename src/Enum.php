@@ -29,7 +29,7 @@ class Enum
 
         throw new Exception\Invalid(
             $value,
-            "Invalid value, expected one of " . implode(",", $this->valuesString())
+            "Invalid value, expected one of " . implode(",", $this->valuesString()),
         );
     }
 
@@ -77,7 +77,7 @@ class Enum
     {
         return array_map(function ($value): string {
             if (is_scalar($value) || is_object($value) && method_exists($value, '__toString')) {
-                return (string)$value;
+                return (string) $value;
             }
             return var_export($value, true);
         }, $this->values);

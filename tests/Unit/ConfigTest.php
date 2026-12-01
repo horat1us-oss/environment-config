@@ -15,8 +15,7 @@ class ConfigTest extends TestCase
 {
     public function testPrefix(): void
     {
-        $config = new class("PREFIX_") extends Environment\Config
-        {
+        $config = new class ("PREFIX_") extends Environment\Config {
             public function getValue(): int
             {
                 return $this->getEnv("KEY");
@@ -28,8 +27,7 @@ class ConfigTest extends TestCase
 
     public function testDefault(): void
     {
-        $config = new class extends Environment\Config
-        {
+        $config = new class extends Environment\Config {
             public function getValue(): int
             {
                 return $this->getEnv("KEY", 10);
@@ -41,8 +39,7 @@ class ConfigTest extends TestCase
 
     public function testDefaultStringCallable(): void
     {
-        $config = new class extends Environment\Config
-        {
+        $config = new class extends Environment\Config {
             public function getValue(): string
             {
                 return $this->getEnv("KEY", "substr");
@@ -54,8 +51,7 @@ class ConfigTest extends TestCase
 
     public function testDefaultArrayCallable(): void
     {
-        $config = new class extends Environment\Config
-        {
+        $config = new class extends Environment\Config {
             public function getValue(): int
             {
                 return $this->getEnv("KEY", [$this, 'calculateDefault']);
@@ -72,8 +68,7 @@ class ConfigTest extends TestCase
 
     public function testDefaultClosure(): void
     {
-        $config = new class extends Environment\Config
-        {
+        $config = new class extends Environment\Config {
             public function getValue(): int
             {
                 return $this->getEnv("KEY", function (): int {
@@ -87,8 +82,7 @@ class ConfigTest extends TestCase
 
     public function testDefaultNull(): void
     {
-        $config = new class extends Environment\Config
-        {
+        $config = new class extends Environment\Config {
             public function getNullValue()
             {
                 return $this->getEnv("KEY", [$this, 'null']);
@@ -102,8 +96,7 @@ class ConfigTest extends TestCase
     {
         $prefix = 'testPrefix';
 
-        $config = new class($prefix) extends Environment\Config
-        {
+        $config = new class ($prefix) extends Environment\Config {
             public function getValue(): int
             {
                 return $this->getEnv("KEY");
@@ -119,14 +112,13 @@ class ConfigTest extends TestCase
     {
         $prefix = 'PREFIX_';
 
-        $config = new class($prefix) extends Environment\Config
-        {
+        $config = new class ($prefix) extends Environment\Config {
             public function getValue()
             {
                 return $this->getEnvStrict(
                     'VALUE',
                     Environment\Enum::fromConstants(EnumTest::class, 'VALUE_', [EnumTest::VALUE_BOOL]),
-                    [$this, 'null']
+                    [$this, 'null'],
                 );
             }
         };

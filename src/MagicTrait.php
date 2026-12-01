@@ -30,8 +30,8 @@ trait MagicTrait
             substr(
                 preg_replace('/([A-Z])/', '_$1', $methodName),
                 1,
-                strlen($methodName) * 2
-            )
+                strlen($methodName) * 2,
+            ),
         );
 
         return $suffix;
@@ -44,7 +44,7 @@ trait MagicTrait
     private function getEnvironment()
     {
         $fieldName = $this->getEnvironmentKeySuffix(
-            $this->getCalledMethod()
+            $this->getCalledMethod(),
         );
 
         return $this->getEnv($fieldName);
