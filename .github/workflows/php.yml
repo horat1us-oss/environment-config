@@ -21,7 +21,6 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php-versions }}
-          ini-values: "post_max_size=128M"
           coverage: xdebug
 
       - name: Check PHP Version
@@ -44,11 +43,11 @@ jobs:
         if: steps.composer-cache.outputs.cache-hit != 'true'
         run: composer install --prefer-dist --no-progress
 
-      - name: Run PHPCS linter
+      - name: Run PHP-CS-Fixer (PER-CS 3.0)
         run: composer run-script lint
 
       - name: Run PHPUnit tests
-        run: composer run-script cover-xml
+        run: composer run-script cover
 
       - name: Upload coverage to CodeCov
         uses: codecov/codecov-action@v7
