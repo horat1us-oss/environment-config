@@ -27,13 +27,13 @@ class InvalidTest extends TestCase
     public function testToString(): void
     {
         $expectedExceptionStringConversion = Invalid::class . ': '
-            . $this->fakeInvalid->getMessage() .' in '
+            . $this->fakeInvalid->getMessage() . ' in '
             . $this->fakeInvalid->getFile() . ':'
-            . $this->fakeInvalid->getLine(). PHP_EOL
+            . $this->fakeInvalid->getLine() . PHP_EOL
             . 'Stack trace:' . PHP_EOL
             . $this->fakeInvalid->getTraceAsString() . PHP_EOL
             . "Value: '" . static::VALUE . "'";
 
-        $this->assertEquals($expectedExceptionStringConversion, (string)$this->fakeInvalid);
+        $this->assertEquals($expectedExceptionStringConversion, (string) $this->fakeInvalid);
     }
 }

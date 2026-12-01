@@ -47,14 +47,13 @@ class EnumTest extends TestCase
             static::VALUE_FLOAT,
             static::VALUE_ARRAY,
             static::VALUE_NULL,
-            new class
-            {
+            new class {
                 public function __toString(): string
                 {
                     return 'Anonymous';
                 }
             },
-            new \stdClass()
+            new \stdClass(),
         ]);
 
         $this->expectException(Exception\Invalid::class);
@@ -74,7 +73,7 @@ class EnumTest extends TestCase
                 'VALUE_BOOL' => static::VALUE_BOOL,
                 'VALUE_NULL' => static::VALUE_NULL,
             ]),
-            $enum
+            $enum,
         );
     }
 
@@ -82,7 +81,7 @@ class EnumTest extends TestCase
     {
         $this->assertEquals(
             new Enum([true, false, "0", "1", 0, 1]),
-            Enum::boolean()
+            Enum::boolean(),
         );
     }
 }
